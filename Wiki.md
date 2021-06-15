@@ -1,4 +1,5 @@
 ![GitHub Cover](https://user-images.githubusercontent.com/73695967/121904995-4e99b380-cd47-11eb-8429-01ffa7d1e548.png)
+<hr>
 <h1>Wiki</h1>
 <h2>Table of contents</h2>
 <a href="#introduction">Introduction</a><br>
@@ -110,5 +111,5 @@ Here is the list of all the grid items and their tools:
 <h4>The Download Button</h4>
 <p>The download downloads your image as PNG</p>
 
-<blockquote>If you found any issue with the documentation, please create an issue with the section of the error in the documentation.</blockquote>
+<blockquote>If you found any issue with the documentation, please create an issue tagged "documentation".</blockquote>
 <hr>
